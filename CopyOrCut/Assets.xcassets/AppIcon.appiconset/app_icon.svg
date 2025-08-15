@@ -1,0 +1,25 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="1024" height="1024" rx="200" fill="#4A90E2"/>
+  
+  <!-- 剪贴板外框 -->
+  <rect x="212" y="162" width="600" height="700" rx="40" fill="#FFFFFF"/>
+  
+  <!-- 剪贴板顶部 -->
+  <rect x="312" y="162" width="400" height="80" rx="20" fill="#E0E0E0"/>
+  
+  <!-- 剪贴板内容线条 -->
+  <rect x="262" y="292" width="500" height="20" rx="10" fill="#E0E0E0"/>
+  <rect x="262" y="362" width="500" height="20" rx="10" fill="#E0E0E0"/>
+  <rect x="262" y="432" width="500" height="20" rx="10" fill="#E0E0E0"/>
+  <rect x="262" y="502" width="500" height="20" rx="10" fill="#E0E0E0"/>
+  <rect x="262" y="572" width="500" height="20" rx="10" fill="#E0E0E0"/>
+  
+  <!-- 选中标记 -->
+  <circle cx="712" cy="362" r="30" fill="#4CAF50"/>
+  <path d="M697 362L707 372L727 352" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- 固定标记 -->
+  <circle cx="712" cy="502" r="30" fill="#FFC107"/>
+  <path d="M712 492V512M702 492H722" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
